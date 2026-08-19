@@ -14,7 +14,7 @@
 
 **Comprehensive Learning & Hands-On Repository for the DotNet & Angular Full-Stack Track**
 
-Developed by **Kattamuri Sanjana Priya Darshini** • *Vignan's Foundation for Science, Technology and Research*
+Developed by **Kollipara V N S T B Anusha** • *Vignan's Foundation for Science, Technology and Research*
 
 ---
 
@@ -279,8 +279,8 @@ ng serve
 
 ## 👤 Author
 
-**Kattamuri Sanjana Priya Darshini**
-* **Registration Number:** 231FA04D07
+**Kollipara V N S T B Anusha**
+* **Registration Number:** 231FA04C99
 * **Degree:** B.Tech in Computer Science and Engineering
 * **Institution:** Vignan's Foundation for Science, Technology and Research (Vignan University)
 * **Program:** Cognizant Deep Skilling and Up Skilling (DotNet & Angular Track)
